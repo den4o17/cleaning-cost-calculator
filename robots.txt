@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://den4o17.github.io/cleaning-cost-calculator/sitemap.xml

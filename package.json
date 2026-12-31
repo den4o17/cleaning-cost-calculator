@@ -1,0 +1,13 @@
+{
+  "name": "cleaning-cost-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Бесплатный статический калькулятор себестоимости уборки офиса и цены договора для клининговых компаний.",
+  "scripts": {
+    "start": "python3 -m http.server 8765",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
